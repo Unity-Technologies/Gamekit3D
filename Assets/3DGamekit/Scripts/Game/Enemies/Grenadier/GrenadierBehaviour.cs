@@ -173,7 +173,7 @@ namespace Gamekit3D
 
             Vector3 toTarget = m_GrenadeTarget - transform.position;
 
-            //the grenade is launched a couple of meters in "front" of the player, because it bounce and roll, to make it a bit ahrder for the player
+            //the grenade is launched a couple of meters in "front" of the player, because it bounces and rolls, to make it a bit harder for the player
             //to avoid it
             Vector3 target = transform.position + (toTarget - toTarget * 0.3f);
 

@@ -127,7 +127,7 @@ namespace Gamekit3D
                     if (attackVector.magnitude < 0.001f)
                     {
                         // A zero vector for the sphere cast don't yield any result, even if a collider overlap the "sphere" created by radius. 
-                        // so we set a very tiny microscopic forward cast to be sure it will catch anything overlaping that "stationary" sphere cast
+                        // so we set a very tiny microscopic forward cast to be sure it will catch anything overlapping that "stationary" sphere cast
                         attackVector = Vector3.forward * 0.0001f;
                     }
 
@@ -168,7 +168,7 @@ namespace Gamekit3D
 
             if ((targetLayers.value & (1 << other.gameObject.layer)) == 0)
             {
-                //hit an object that is not in our layer, this end the attack. we "bounce" off it
+                //hit an object that is not in our layer, this ends the attack. we "bounce" off it
                 return false;
             }
 
