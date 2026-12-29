@@ -82,7 +82,7 @@ namespace Gamekit3D
             controller.animator.SetTrigger(hashHit);
             controller.animator.SetTrigger(hashThrown);
 
-            //We unparent the deathAudio source, as it would destroy it with the gameobject when it get replaced by the ragdol otherwise
+            //We unparent the deathAudio source, as it would destroy it with the gameobject when it gets replaced by the ragdoll otherwise
             deathAudio.transform.SetParent(null, true);
             deathAudio.PlayRandomClip();
 
@@ -163,7 +163,7 @@ namespace Gamekit3D
 
             if (m_Fleeing || fromTarget.sqrMagnitude <= fleeingDistance * fleeingDistance)
             {
-                //player is too close from us, pick a point diametrically oppossite at twice that distance and try to move there.
+                //player is too close from us, pick a point diametrically opposite at twice that distance and try to move there.
                 Vector3 fleePoint = transform.position + fromTarget.normalized * 2 * fleeingDistance;
 
                 Debug.DrawLine(fleePoint, fleePoint + Vector3.up * 10.0f);

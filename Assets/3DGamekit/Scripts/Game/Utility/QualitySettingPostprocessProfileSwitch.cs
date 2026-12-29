@@ -142,7 +142,7 @@ namespace Gamekit3D
                 int selected = EditorGUILayout.Popup("Add Quality Settings", -1, remainingQualityNames);
                 if (selected != -1)
                 {
-                    Undo.RecordObject(target, "Added new Quality Setting in LayerCUllDistance");
+                    Undo.RecordObject(target, "Added new Quality Setting in LayerCullDistance");
 
                     QualitySettingPostprocessProfileSwitch.QualitySettingEntry newEntry =
                         new QualitySettingPostprocessProfileSwitch.QualitySettingEntry();
