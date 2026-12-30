@@ -25,7 +25,7 @@ namespace Gamekit3D
         {
             audioSource = GetComponent<AudioSource>();
             if (audioSource.clip == null) yield break;
-            if (audioListener == null) audioListener = GameObject.FindFirstObjectByType<AudioListener>();
+            if (audioListener == null) audioListener = GameObject.FindAnyObjectByType<AudioListener>();
             audioSource.loop = false;
             delays = new WaitForSeconds[7];
             for (var i = 0; i < delays.Length; i++)

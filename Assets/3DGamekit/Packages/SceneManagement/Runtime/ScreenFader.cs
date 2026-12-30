@@ -18,7 +18,7 @@ namespace Gamekit3D
                 if (s_Instance != null)
                     return s_Instance;
 
-                s_Instance = FindFirstObjectByType<ScreenFader>();
+                s_Instance = FindAnyObjectByType<ScreenFader>();
 
                 if (s_Instance != null)
                     return s_Instance;

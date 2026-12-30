@@ -13,7 +13,7 @@ namespace Gamekit3D
                 if (s_Instance != null)
                     return s_Instance;
 
-                s_Instance = FindFirstObjectByType<Translator>();
+                s_Instance = FindAnyObjectByType<Translator>();
 
                 if (s_Instance != null)
                     return s_Instance;

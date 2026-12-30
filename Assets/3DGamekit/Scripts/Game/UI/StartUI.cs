@@ -33,7 +33,7 @@ namespace Gamekit3D
                 Cursor.visible = true;
             }
 
-            m_Directors = FindObjectsByType<PlayableDirector>(FindObjectsSortMode.None);
+            m_Directors = FindObjectsByType<PlayableDirector>();
         }
 
         public void Quit()

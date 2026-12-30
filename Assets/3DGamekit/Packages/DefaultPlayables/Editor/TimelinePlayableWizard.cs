@@ -11,6 +11,7 @@ using UnityEngine.UI;
 
 public class TimelinePlayableWizard : EditorWindow
 {
+    [Serializable]
     public class Variable : IComparable
     {
         public string name;
@@ -78,6 +79,7 @@ public class TimelinePlayableWizard : EditorWindow
     }
 
 
+    [Serializable]
     public class UsableType : IComparable
     {
         public readonly string name;
@@ -203,6 +205,7 @@ public class TimelinePlayableWizard : EditorWindow
     }
 
 
+    [Serializable]
     public class UsableProperty : IComparable
     {
         public enum Usability

@@ -12,7 +12,7 @@ namespace Gamekit3D
                 if (instance != null)
                     return instance;
 
-                instance = FindFirstObjectByType<SavedData>();
+                instance = FindAnyObjectByType<SavedData>();
 
                 if (instance != null)
                     return instance;

@@ -44,7 +44,7 @@ namespace Gamekit3D
             if (controllerCameraTransform != null)
                 controllerCamera = controllerCameraTransform.GetComponent<CinemachineVirtualCameraBase>();
 
-            PlayerController playerController = FindFirstObjectByType<PlayerController>();
+            PlayerController playerController = FindAnyObjectByType<PlayerController>();
             if (playerController != null && playerController.name == "Ellen")
             {
                 follow = playerController.transform;

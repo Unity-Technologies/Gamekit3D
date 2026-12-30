@@ -18,7 +18,7 @@ namespace Gamekit3D
             {
                 if (instance != null)
                     return instance;
-                instance = FindFirstObjectByType<PersistentDataManager>();
+                instance = FindAnyObjectByType<PersistentDataManager>();
                 if (instance != null)
                     return instance;
 

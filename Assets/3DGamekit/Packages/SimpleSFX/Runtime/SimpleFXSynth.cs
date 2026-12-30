@@ -17,7 +17,7 @@ namespace Gamekit3D.SimpleSFX
         public float duration = 5;
         public bool playOnStart = true;
         public SynthLayer[] layers;
-        new public AudioSource audio;
+        public AudioSource audio;
 
         static Dictionary<string, AudioClip> clips = new Dictionary<string, AudioClip>();
 
