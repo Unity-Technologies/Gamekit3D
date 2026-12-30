@@ -55,8 +55,6 @@ namespace Gamekit3D
             //if (camera != lastCamera)
             {
                 reflectionCamera.fieldOfView = camera.fieldOfView;
-                reflectionCamera.layerCullSpherical = true;
-                reflectionCamera.layerCullDistances = camera.layerCullDistances;
                 reflectionCamera.farClipPlane = camera.farClipPlane;
             }
 
