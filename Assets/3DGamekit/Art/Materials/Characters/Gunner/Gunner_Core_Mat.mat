@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 10
+  version: 11
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -21,14 +21,13 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Gunner_Core_Mat
-  m_Shader: {fileID: -6465566751694194690, guid: b3dbe80b17ecb43cdb8e99e7c891c3d3,
-    type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: b3dbe80b17ecb43cdb8e99e7c891c3d3, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
   m_InvalidKeywords:
   - _EMISSION
-  m_LightmapFlags: 3
+  m_LightmapFlags: 11
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
@@ -197,6 +196,8 @@ Material:
     - _RimPower: 1
     - _RimPower2: 3
     - _Scale: 5
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness01: 0.5
     - _Smoothness02: 0.5
     - _SmoothnessTextureChannel: 0

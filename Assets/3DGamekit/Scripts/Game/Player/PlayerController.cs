@@ -2,7 +2,6 @@
 using Gamekit3D.Message;
 using System.Collections;
 using Unity.Cinemachine;
-using UnityEngine.XR.WSA;
 
 namespace Gamekit3D
 {
